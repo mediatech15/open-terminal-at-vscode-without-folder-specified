@@ -1,0 +1,41 @@
+{
+  "name": "auto-terminal-on-startup",
+  "displayName": "Auto Terminal on Startup",
+  "description": "Automatically opens a terminal in the editor area when VS Code starts without a folder",
+  "version": "1.0.0",
+  "publisher": "xiaolai",
+  "engines": {
+    "vscode": "^1.84.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Auto Terminal on Startup",
+      "properties": {
+        "autoTerminal.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable automatic terminal opening on startup"
+        },
+        "autoTerminal.onlyWhenNoFolder": {
+          "type": "boolean",
+          "default": true,
+          "description": "Only open terminal when no folder is open"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "package": "vsce package",
+    "install-local": "code --install-extension auto-terminal-on-startup-1.0.0.vsix"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.84.0"
+  }
+}
