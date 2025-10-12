@@ -1,5 +1,8 @@
 # Auto Terminal on Startup
 
+[![Visual Studio Marketplace Version](https://img.shields.io/visual-studio-marketplace/v/lixiaolai.auto-terminal-on-startup)](https://marketplace.visualstudio.com/items?itemName=lixiaolai.auto-terminal-on-startup)
+[![Visual Studio Marketplace Installs](https://img.shields.io/visual-studio-marketplace/i/lixiaolai.auto-terminal-on-startup)](https://marketplace.visualstudio.com/items?itemName=lixiaolai.auto-terminal-on-startup)
+
 A simple VS Code extension that automatically opens a terminal in the editor area when VS Code starts without a folder.
 
 ## Features
@@ -16,31 +19,19 @@ A simple VS Code extension that automatically opens a terminal in the editor are
 
 ## Installation
 
-### Method 1: Install from VSIX (Recommended)
+Install from the VS Code Marketplace:
 
-1. Package the extension:
-   ```bash
-   cd /path/to/open-terminal-at-vscode-without-folder-specified
-   npm install -g @vscode/vsce
-   vsce package
-   ```
+1. Open VS Code
+2. Go to Extensions view (`Cmd+Shift+X` or `Ctrl+Shift+X`)
+3. Search for "Auto Terminal on Startup"
+4. Click Install
 
-2. Install the VSIX file:
-   ```bash
-   code --install-extension auto-terminal-on-startup-1.0.0.vsix
-   ```
+Or install via command line:
+```bash
+code --install-extension lixiaolai.auto-terminal-on-startup
+```
 
-### Method 2: Development Mode
-
-1. Copy the extension folder to VS Code extensions directory:
-   ```bash
-   cp -r /path/to/open-terminal-at-vscode-without-folder-specified \
-         ~/.vscode/extensions/auto-terminal-on-startup-1.0.0
-   ```
-
-2. Restart VS Code
-
-3. The extension will be active immediately
+Or visit the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=lixiaolai.auto-terminal-on-startup)
 
 ## Extension Settings
 
@@ -111,14 +102,15 @@ Or disable the extension completely:
 
 ## Uninstallation
 
-```bash
-code --uninstall-extension xiaolai.auto-terminal-on-startup
-```
-
-Or via VS Code:
+Via VS Code:
 1. Go to Extensions view (`Cmd+Shift+X` or `Ctrl+Shift+X`)
 2. Find "Auto Terminal on Startup"
 3. Click Uninstall
+
+Or via command line:
+```bash
+code --uninstall-extension lixiaolai.auto-terminal-on-startup
+```
 
 ## Development
 
