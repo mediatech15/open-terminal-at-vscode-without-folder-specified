@@ -4,6 +4,7 @@
   "description": "Automatically opens a terminal in the editor area when VS Code starts without a folder",
   "version": "1.0.1",
   "publisher": "lixiaolai",
+  "icon": "icon.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/xiaolai/open-terminal-at-vscode-without-folder-specified"
