@@ -16,10 +16,24 @@
     "Other"
   ],
   "activationEvents": [
-    "onStartupFinished"
+    "onStartupFinished",
+    "onCommand:autoTerminal.openInEditor"
   ],
   "main": "./extension.js",
   "contributes": {
+    "commands": [
+      {
+        "command": "autoTerminal.openInEditor",
+        "title": "Open Terminal in Editor Area"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "autoTerminal.openInEditor",
+        "key": "shift+ctrl+t",
+        "mac": "shift+cmd+t"
+      }
+    ],
     "configuration": {
       "title": "Auto Terminal on Startup",
       "properties": {

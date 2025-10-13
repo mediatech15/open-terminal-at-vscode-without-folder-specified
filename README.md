@@ -9,6 +9,7 @@ A simple VS Code extension that automatically opens a terminal in the editor are
 
 - Automatically opens a terminal when VS Code launches without a workspace/folder
 - Terminal opens in the editor area (based on your `terminal.integrated.defaultLocation` setting)
+- Keyboard shortcut: **Shift+Cmd+T** (Mac) or **Shift+Ctrl+T** (Windows/Linux) to open terminal in editor area anytime
 - Configurable: Can be enabled/disabled via settings
 - Option to control whether it only opens when no folder is present
 
@@ -32,6 +33,17 @@ code --install-extension lixiaolai.auto-terminal-on-startup
 ```
 
 Or visit the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=lixiaolai.auto-terminal-on-startup)
+
+## Usage
+
+### Keyboard Shortcut
+
+Press **Shift+Cmd+T** (Mac) or **Shift+Ctrl+T** (Windows/Linux) to open a terminal in the editor area at any time.
+
+You can also access this command via the Command Palette:
+1. Press `Cmd+Shift+P` (macOS) or `Ctrl+Shift+P` (Windows/Linux)
+2. Type "Open Terminal in Editor Area"
+3. Press Enter
 
 ## Extension Settings
 
@@ -134,6 +146,12 @@ vsce package
 - 500ms delay is hardcoded (may need adjustment for slower systems)
 
 ## Release Notes
+
+### 1.1.0
+
+New features:
+- Added keyboard shortcut: Shift+Cmd+T (Mac) / Shift+Ctrl+T (Windows/Linux) to open terminal in editor area
+- Added command "Open Terminal in Editor Area" accessible via Command Palette
 
 ### 1.0.0
 
