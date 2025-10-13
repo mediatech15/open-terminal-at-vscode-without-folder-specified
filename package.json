@@ -2,7 +2,7 @@
   "name": "auto-terminal-on-startup",
   "displayName": "Auto Terminal on Startup",
   "description": "Automatically opens a terminal in the editor area when VS Code starts without a folder",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "publisher": "lixiaolai",
   "icon": "icon.png",
   "repository": {
