@@ -1,13 +1,13 @@
 {
   "name": "auto-terminal-on-startup",
-  "displayName": "Auto Terminal on Startup",
+  "displayName": "Auto Terminal on Startup (mediatech15)",
   "description": "Automatically opens a terminal in the editor area when VS Code starts without a folder",
-  "version": "1.1.0",
-  "publisher": "lixiaolai",
+  "version": "1.2.0",
+  "publisher": "mediatech15",
   "icon": "icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/xiaolai/open-terminal-at-vscode-without-folder-specified"
+    "url": "https://github.com/mediatech15/open-terminal-at-vscode-without-folder-specified"
   },
   "engines": {
     "vscode": "^1.84.0"
@@ -16,8 +16,7 @@
     "Other"
   ],
   "activationEvents": [
-    "onStartupFinished",
-    "onCommand:autoTerminal.openInEditor"
+    "onStartupFinished"
   ],
   "main": "./extension.js",
   "contributes": {
@@ -27,13 +26,7 @@
         "title": "Open Terminal in Editor Area"
       }
     ],
-    "keybindings": [
-      {
-        "command": "autoTerminal.openInEditor",
-        "key": "shift+ctrl+t",
-        "mac": "shift+cmd+t"
-      }
-    ],
+    "keybindings": [],
     "configuration": {
       "title": "Auto Terminal on Startup",
       "properties": {
@@ -51,10 +44,15 @@
     }
   },
   "scripts": {
-    "package": "vsce package",
+    "package": "npx vsce package",
     "install-local": "code --install-extension auto-terminal-on-startup-1.0.0.vsix"
   },
   "devDependencies": {
-    "@types/vscode": "^1.84.0"
+    "@types/vscode": "^1.84.0",
+    "@vscode/vsce": "^2.1.0"
+  },
+  "overrides": {
+    "undici": "7.10.0",
+    "cheerio": "1.0.0-rc.12"
   }
 }

@@ -4,7 +4,7 @@ const vscode = require('vscode');
  * Opens a terminal in the editor area
  */
 function openTerminalInEditor() {
-    vscode.commands.executeCommand('workbench.action.terminal.new', {
+    vscode.commands.executeCommand('workbench.action.terminal.toggle', {
         // This opens terminal in the default location (which should be 'editor' from settings)
     }).then(() => {
         console.log('Terminal opened in editor area');
